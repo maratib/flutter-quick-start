@@ -1,51 +1,16 @@
-# Flutter Glass Effect
+# Flutter Quick Start
 
-Flutter Glass Effect sample.
+A new Flutter project.
 
-### Full source code
+## Getting Started
 
-[Github](https://github.com/maratib/flutter-clip-path)
+This project is a starting point for a Flutter application.
 
-<table width="100%">
-<tr><td valign="top">
+A few resources to get you started if this is your first Flutter project:
 
-```dart
-import 'dart:ui';
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-import 'package:flutter/material.dart';
-
-class GlassEffect extends StatelessWidget {
-  const GlassEffect({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return ClipRRect(
-      borderRadius: BorderRadius.circular(20.0),
-      child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 15, sigmaY: 15),
-        child: Container(
-          width: 300,
-          height: 300,
-          decoration: BoxDecoration(
-            // color: Colors.white.withOpacity(0.3),
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [Colors.white70, Colors.white10],
-            ),
-            borderRadius: BorderRadius.circular(20.0),
-          ),
-          child: Center(child: Text('Glass')),
-        ),
-      ),
-    );
-  }
-}
-```
-
-</td><td valign="top">
-
-![Flutter GlassEffect](glass-effect.jpg)
-
-</td></tr>
-</table>
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
