@@ -1,4 +1,4 @@
-# flutter_quick_start
+# Flutter Quick Start
 
 A new Flutter project.
 
